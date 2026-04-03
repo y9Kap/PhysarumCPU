@@ -1,6 +1,7 @@
 ﻿using SixLabors.ImageSharp;
 using SixLabors.ImageSharp.PixelFormats;
 using System.Runtime.CompilerServices;
+using System.Diagnostics;
 namespace PhysarumCPU;
 
 class Program
@@ -54,12 +55,23 @@ class Program
         Image<Rgb24> gradients = Image.Load<Rgb24>(loadPath);
         Image<Rgb24> image = new Image<Rgb24>(worldWidth, worldHeight);
         
+        string videoOutputPath = Path.Combine(projectDir ?? string.Empty, "output.mp4");
+        var ffmpegStartInfo = new ProcessStartInfo
+        {
+            FileName = "ffmpeg",
+            Arguments = $"-loglevel error -y -f rawvideo -pixel_format rgb24 -video_size {worldWidth}x{worldHeight} -framerate 30 -i - -c:v libx264 -pix_fmt yuv420p \"{videoOutputPath}\"",
+            UseShellExecute = false,
+            RedirectStandardInput = true,
+            CreateNoWindow = true
+        };
+        using var ffmpegProcess = Process.Start(ffmpegStartInfo);
+        using var ffmpegStream = ffmpegProcess?.StandardInput.BaseStream;
+        byte[] pixelBuffer = new byte[worldWidth * worldHeight * 3];
+
         p.RebootAgents();
         
         for (int k = 0; k < iterations; k++)
         {
-            string savePath = Path.Combine(projectDir ?? string.Empty, "Pictures", $"picture{k}.png");
-            
             for (int i = 0; i < worldWidth; i++)
             {
                 for (int j = 0; j < worldHeight; j++)
@@ -86,12 +98,16 @@ class Program
                 }
             }
 
-            image.SaveAsPng(savePath);
+            image.CopyPixelDataTo(pixelBuffer);
+            ffmpegStream?.Write(pixelBuffer);
             
             for(int i = 0; i < 5; i++)p.Step();
             
             Console.WriteLine($"{k} / {iterations}");
         }
+        
+        ffmpegStream?.Close();
+        ffmpegProcess?.WaitForExit();
     }
     
     static string GetSourceFilePath([CallerFilePath] string? path = null) => path ?? string.Empty;
