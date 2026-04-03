@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "D7DghXF8nEk=",
+  "success": true,
+  "projectFilePath": "/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/PhysarumCPU.csproj",
+  "expectedPackageFiles": [
+    "/home/rek/.nuget/packages/sixlabors.imagesharp/3.1.12/sixlabors.imagesharp.3.1.12.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,17 @@
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/bin/Debug/net10.0/PhysarumCPU
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/bin/Debug/net10.0/PhysarumCPU.deps.json
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/bin/Debug/net10.0/PhysarumCPU.runtimeconfig.json
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/bin/Debug/net10.0/PhysarumCPU.dll
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/bin/Debug/net10.0/PhysarumCPU.pdb
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/obj/Debug/net10.0/PhysarumCPU.GeneratedMSBuildEditorConfig.editorconfig
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/obj/Debug/net10.0/PhysarumCPU.AssemblyInfoInputs.cache
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/obj/Debug/net10.0/PhysarumCPU.AssemblyInfo.cs
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/obj/Debug/net10.0/PhysarumCPU.csproj.CoreCompileInputs.cache
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/obj/Debug/net10.0/PhysarumCPU.dll
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/obj/Debug/net10.0/refint/PhysarumCPU.dll
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/obj/Debug/net10.0/PhysarumCPU.pdb
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/obj/Debug/net10.0/PhysarumCPU.genruntimeconfig.cache
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/obj/Debug/net10.0/ref/PhysarumCPU.dll
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/bin/Debug/net10.0/SixLabors.ImageSharp.dll
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/obj/Debug/net10.0/PhysarumCPU.csproj.AssemblyReference.cache
+/home/rek/Рабочий стол/C#/PhysarumCPU/PhysarumCPU/obj/Debug/net10.0/Physarum.189AE85D.Up2Date
